@@ -1,3 +1,5 @@
+#>@internal dah.sch:z_private/exe/check
+
 execute unless data storage dah.sch:task save[0].on run return fail
 
 execute store result score current dah.sch.ram run function dah.sch:get_time

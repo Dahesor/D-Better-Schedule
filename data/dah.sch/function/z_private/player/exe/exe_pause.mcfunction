@@ -1,3 +1,5 @@
+#>@internal dah.sch:z_private/player/exe/exe_pause
+
 data modify storage dah.sch:task this set from storage dah.sch:task player[0].pause[0]
 data remove storage dah.sch:task player[0].pause[0]
 

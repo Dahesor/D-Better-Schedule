@@ -1,3 +1,5 @@
+#>@internal dah.sch:z_private/player/looper
+
 execute unless data storage dah.sch:task player[0] run return fail
 
 execute store result score #UID dah.sch.ram run data get storage dah.sch:task player[0].UID

@@ -1,3 +1,14 @@
+#>@public dah.sch:new
+# A scheduler that keeps the context.
+# It will record the executor, location, rotation, and dimension of the current context,
+# and run a command after a specified delay in this recorded context.
+# @input storage dah.sch:new new
+#   The new task to be scheduled.
+#   @type ::dah_sch::dah_task_raw
+# @context @any
+# @returns
+#   @result the gametime or playertime that this task is scheduled to run at.
+
 execute if entity @s[type=player] if data storage dah.sch:new new{offline:"pause"} unless data storage dah.sch:new new{flags:["no_executer"]} run return run function dah.sch:z_private/parse/player/pause
 execute if entity @s[type=player] if data storage dah.sch:new new{offline:"delay"} unless data storage dah.sch:new new{flags:["no_executer"]} run return run function dah.sch:z_private/parse/player/delay
 

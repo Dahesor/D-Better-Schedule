@@ -1,3 +1,5 @@
+#>@internal dah.sch:z_private/parse/player/pause
+
 execute store result score next dah.sch.ram run data get storage dah.sch:new new.time
 execute store result score current dah.sch.ram run scoreboard players get @s dah.sch.player
 scoreboard players operation current dah.sch.ram += next dah.sch.ram

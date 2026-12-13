@@ -1,3 +1,6 @@
+#>dah.sch:z_private/tick
+# @protected within minecraft
+
 scoreboard players add @a dah.sch.player 1
 execute store result score $player dah.sch.ram if entity @a
 data modify storage dah.sch:task online set value []

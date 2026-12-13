@@ -1,3 +1,6 @@
+#>@public dah.sch:example
+# A set of example usages to use this library
+
 #1
 function dah.sch:set {time:10,run:"say 2"}
 

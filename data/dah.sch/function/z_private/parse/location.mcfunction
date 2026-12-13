@@ -1,3 +1,5 @@
+#>@internal dah.sch:z_private/parse/location
+
 tp @s ~ ~ ~ ~ ~
 data modify storage dah.sch:task this.position set from entity @s Pos
 data modify storage dah.sch:task this.rotation set from entity @s Rotation
